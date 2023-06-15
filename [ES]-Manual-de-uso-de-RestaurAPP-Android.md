@@ -13,7 +13,7 @@ Además, esta pantalla permite la opción de cambio de idioma, entre Inglés o E
 Finalmente, si no disponemos aun de una cuenta, y no contamos con una cuenta de Google, podemos pulsar en el texto inferior para acceder a la pantalla de registro.
 
 ## Pantalla de Registro
-<img src="./images/sign_up_page.png" style="width:35%">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/sign_up_page.png" width="25%">
 
 Esta pantalla presenta utilidad cuando queremos crear una cuenta nueva de correo electrónico y contraseña. 
 Al igual que la página de inicio de sesión, cuenta con la opción de cambio de idioma. Y, con una validación que guiará al usuario para poder crear una cuenta en caso de que los datos que haya agregado sean incorrectos o presenten un defecto.
@@ -32,5 +32,5 @@ Cada una está destinada a una funcionalidad que veremos en los siguientes apart
 ## Páginas de creación de comanda
 
 ### Pantalla de Selección de Mesas
-<img src="./images/create_page.png" style="width:35%">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_page.png" width="25%">
 
