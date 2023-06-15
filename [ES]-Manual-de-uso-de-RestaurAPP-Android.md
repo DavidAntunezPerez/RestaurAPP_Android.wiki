@@ -1,3 +1,5 @@
+En este Manual de uso podrás ver una explicación de las funciones disponibles de la aplicación de RestaurAPP Android, así como visualizar todas sus pantallas, su uso y todas las opciones que estas nos prestan.
+
 
 ## Pantalla de Inicio de Sesión
 <p align="center">
