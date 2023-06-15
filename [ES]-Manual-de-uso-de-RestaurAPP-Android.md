@@ -121,3 +121,22 @@ Tenemos tanto número de mesa, título, descripción, precio total y además una
 
 En la parte superior, tenemos tres botones, que analizaremos de izquierda a derecha:
 - Botón de exportar a .CSV : Al utilizar este botón se generará un archivo JSON con la información de la comanda, que será recogido por un script de Pyhon ejecutado mediante Chaquopy que retomará los datos de ese JSON y generará un archivo .CSV mediante un DataFrame de Pandas. Es decir, este botón servirá para generar un archivo .CSV que será posteriormente descargado donde se mostrará la cuenta del cliente que haya pedido esa comanda. Esto permitirá ahorrar tiempo y papel tanto para el cliente como para el restaurante. 
+
+![command_example](https://github.com/DavidAntunezPerez/RestaurAPP_Android/assets/91873698/7472cb88-9935-4d77-b459-f76c3856a7e1)
+
+- Botón de editar comanda: Este botón nos llevará a la siguiente pantalla, la de edición de una comanda, de la que hablaremos posteriormente.
+
+- Botón de cerrar: Este botón cierra la pantalla de visualización de comanda y abrirá de nuevo la de lista de comandas para volver a todas las comandas.
+
+### Pantalla de edición de comanda
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/list_edit_com_page.png" width="35%">
+</p>
+
+Al pulsar sobre el botón de editar comanda, se nos abrirá otra pantalla, esta pantalla está designada a la edición de la información de una comanda.
+En esta pantalla podemos observar los datos de la anterior pantalla en cuadros de edición. Tanto número de mesa como precio total son sólo datos de visualización, pero podremos cambiar el título y descripción de la comanda en sus respectivos cuadros y pulsar el botón de guardar para aplicar los cambios.
+
+También disponemos de un botón arriba a la derecha que nos vuelve a la página de visualización de comandas.
+
+Una vez pulsemos guardar, los cambios se aplicarán y volveremos a la página de listado de comandas.
