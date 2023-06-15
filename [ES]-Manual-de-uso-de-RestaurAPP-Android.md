@@ -34,3 +34,37 @@ Cada una está destinada a una funcionalidad que veremos en los siguientes apart
 ### Pantalla de Selección de Mesas
 <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_page.png" width="25%">
 
+Esta es la primera pantalla para la creación de una comanda, lo primero que un camarero debe hacer es seleccionar la mesa donde se va a tomar la comanda. 
+Esta pantalla toma las mesas creadas en la [aplicación híbrida](https://github.com/alecueto/restauraap) y sus datos, número e información adicional.
+
+Cuando el camarero sepa a qué mesa va a atender, sólo debe clickar en esta para acceder a la siguiente pantalla.
+
+### Pantalla de Selección de Platos
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_page.png" width="25%">
+
+Una vez seleccionada la mesa, estaremos listos para poder crear una comanda. 
+La barra inferior ahora muestra un menú donde se incluyen datos como el precio total de la comanda, y dos botones, el botón de más opciones y el de crear comanda, que veremos a continuación.
+
+En la zona superior podemos ver, el botón para volver atrás a la zona principal de la aplicación, y el número de mesa para el que estamos tomando la comanda.
+
+En la zona central veremos la lista de platos creados con la [aplicación híbrida](https://github.com/alecueto/restauraap), estos platos serán seleccionados a gusto personal del cliente y se agregarán a la comanda. No se podrá crear una comanda sin platos añadidos.
+
+Debajo del número de mesa podemos observar una barra de búsqueda, esta nos permitirá poder filtrar por el plato deseado por el cliente y facilitar y agilizar la creación de la comanda.
+
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_search_function_page.png" width="25%">
+
+Una vez seleccionados los platos, podremos pulsar el botón marrón con un símbolo de más (+) para crear la comanda si así deseamos.
+
+En caso de que queramos aportar o modificar información en la comanda, podemos pulsar el botón de los tres puntos o botón de más información.
+Este botón nos abrirá un menú de opciones para aportar en la comanda antes de la creación.
+
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_more_page.png" width="25%">
+
+El menú de más información de la comanda nos permite:
+- Ver los platos que hemos agregado actualmente a la comanda.
+- Eliminar los platos ya agregados a la comanda con el botón rojo.
+- Añadir información adicional a la comanda, título y descripción.
+
+Una vez tengamos aportada toda la información, solo basta con pulsar el botón de crear comanda (+) para que esta se genere sin problema.
+
+Si las casillas de título o descripción de la comanda están vacías se mostrarán posteriormente estos valores como Comanda sin título y sin descripción añadida respectivamente, podremos modificar estos campos posteriormente en la página de edición de comandas, pero para ello tendremos que acceder a la página de listado de comandas.
