@@ -140,3 +140,49 @@ En esta pantalla podemos observar los datos de la anterior pantalla en cuadros d
 También disponemos de un botón arriba a la derecha que nos vuelve a la página de visualización de comandas.
 
 Una vez pulsemos guardar, los cambios se aplicarán y volveremos a la página de listado de comandas.
+
+## Pantalla de Ajustes
+
+Por último, tenemos la opción de navegar a la pantalla de ajustes, en esta pantalla se podrá editar cierta información sobre el restaurante, así como cambiar la imagen de perfil de este y también el idioma.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/settings_page.png" width="35%">
+</p>
+
+En esta pantalla, tenemos tres campos con información que podemos cambiar a nuestro gusto, la información es nombre del restaurante, descripción de este y ubicación del restaurante. Además, podemos elegir un idioma entre los dos disponibles actualmente (Inglés y Español). 
+
+Una vez hayamos seleccionado y cambiado los campos a nuestro gusto, al pulsar en ajustes estos valores cambiarán automáticamente.
+
+Otra función importante es la de cambiar la imágen de perfil del restaurante. Al acceder la primera vez, vemos la imágen predeterminada de la aplicación designada a un restaurante. Podemos cambiar esta imagen pulsando el botón de editar situado en la esquina inferior derecha de esta.
+
+Al pulsar este botón, se nos abrirá una ventana con tres opciones para editar nuestra imagen:
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/select_image_page.png" width="35%">
+</p>
+
+- Elegir una imagen desde la galería
+
+- Sacar una imágen con la cámara
+
+- Eliminar imagen actual y volver a la imágen predeterminada
+
+Con la primera opción, accederás a la galería de tu dispositivo, donde podrás seleccionar una imagen a tu gusto (máximo 5MB) y al seleccionarla será cargada automáticamente como imagen de perfil del restaurante.
+
+Con la segunda opción, se te exigirá permitir el uso de la cámara de tu dispositivo para capturar una imagen
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/camera_permission_page.png" width="35%">
+</p>
+
+En caso de que seleccionemos la opción de denegar permisos, la próxima vez que selecciones esta opción se te pedirá acceder a los ajustes para dar los permisos de acceso a la cámara
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/camera_permission_denied_page.png" width="35%">
+</p>
+
+En caso de que la cámara tenga permisos, accederás a la cámara de tu dispositivo, donde podrás sacar una foto a tu gusto, y tras pulsar aceptar la imagen se cargará automáticamente como tu imagen de perfil de restaurante.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/camera_takepicture_page.png" width="35%">
+</p>
