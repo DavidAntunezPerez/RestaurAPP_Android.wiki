@@ -1,3 +1,5 @@
+In this User Manual you will be able to see an explanation of the available functions of the RestaurAPP Android application, as well as view all its screens, their use and all the options they provide us.
+
 ## Login Screen
 <p align="center">
    <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/sign_in_page.png" width="35%" align="center">
