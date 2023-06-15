@@ -8,13 +8,13 @@ Esta es la pantalla que veremos la primera vez que iniciemos la aplicación. En 
 
 Además, esta pantalla permite la opción de cambio de idioma, entre Inglés o Español, en el botón de arriba a la derecha del cuadro blanco, al pulsarlo se desplegará un menú donde podremos seleccionar un idioma y este cambiará automáticamente.
 <p align="center">
-   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/change_language_signin.png" width="25%">
+   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/change_language_signin.png" width="35%">
 </p>
 Finalmente, si no disponemos aun de una cuenta, y no contamos con una cuenta de Google, podemos pulsar en el texto inferior para acceder a la pantalla de registro.
 
 ## Pantalla de Registro
 <p align="center">
-   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/sign_up_page.png" width="25%">
+   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/sign_up_page.png" width="35%">
 </p>
 Esta pantalla presenta utilidad cuando queremos crear una cuenta nueva de correo electrónico y contraseña. 
 Al igual que la página de inicio de sesión, cuenta con la opción de cambio de idioma. Y, con una validación que guiará al usuario para poder crear una cuenta en caso de que los datos que haya agregado sean incorrectos o presenten un defecto.
@@ -35,7 +35,7 @@ Cada una está destinada a una funcionalidad que veremos en los siguientes apart
 ### Pantalla de Selección de Mesas
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_page.png" width="25%">
+   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_page.png" width="35%">
 </p>
 
 Esta es la primera pantalla para la creación de una comanda, lo primero que un camarero debe hacer es seleccionar la mesa donde se va a tomar la comanda. 
@@ -46,7 +46,7 @@ Cuando el camarero sepa a qué mesa va a atender, sólo debe clickar en esta par
 ### Pantalla de Selección de Platos
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_page.png" width="25%">
+   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_page.png" width="35%">
 </p>
 
 Una vez seleccionada la mesa, estaremos listos para poder crear una comanda. 
@@ -59,7 +59,7 @@ En la zona central veremos la lista de platos creados con la [aplicación híbri
 Debajo del número de mesa podemos observar una barra de búsqueda, esta nos permitirá poder filtrar por el plato deseado por el cliente y facilitar y agilizar la creación de la comanda.
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_search_function_page.png" width="25%">
+   <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_search_function_page.png" width="35%">
 </p>
 
 Una vez seleccionados los platos, podremos pulsar el botón marrón con un símbolo de más (+) para crear la comanda si así deseamos.
@@ -68,7 +68,7 @@ En caso de que queramos aportar o modificar información en la comanda, podemos 
 Este botón nos abrirá un menú de opciones para aportar en la comanda antes de la creación.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_more_page.png" width="25%">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/create_com_more_page.png" width="35%">
 </p>
 
 El menú de más información de la comanda nos permite:
