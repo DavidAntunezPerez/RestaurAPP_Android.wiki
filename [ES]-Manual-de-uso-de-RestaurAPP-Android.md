@@ -79,3 +79,45 @@ El menú de más información de la comanda nos permite:
 Una vez tengamos aportada toda la información, solo basta con pulsar el botón de crear comanda (+) para que esta se genere sin problema.
 
 Si las casillas de título o descripción de la comanda están vacías se mostrarán posteriormente estos valores como Comanda sin título y sin descripción añadida respectivamente, podremos modificar estos campos posteriormente en la página de edición de comandas, pero para ello tendremos que acceder a la página de listado de comandas.
+
+## Páginas de listado de comanda
+
+### Pantalla de lista de comandas
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/list_page.png" width="35%">
+</p>
+
+Si pulsamos el botón central de navegación, accederemos a la página de listado de comandas. En esta página podemos ver todas las comandas ya creadas en este restaurante, así como filtrarlas al igual que pasaba en la creación de comandas. En cada comanda podemos ver título, descripción, número de mesa, y precio total de cada comanda. 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/search_function_list_page.png" width="35%">
+</p>
+
+Si queremos eliminar una comanda, debemos mantener pulsado durante un tiempo en una de estas para que se despliegue un menú con el botón de eliminar.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/delete_function_page.png" width="35%">
+</p>
+
+Al pulsar sobre eliminar, se abrirá otro menú para confirmar la elección.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/delete_popup_function_page.png" width="35%">
+</p>
+
+Al pulsar sobre eliminar, se eliminará definitivamente la comanda tanto local como de la base de datos de Firebase.
+
+Si lo que queremos es acceder a más información u otras funcionalidades de la aplicación relacionadas a una comanda en concreto, deberemos pulsar en la comanda con una pulsación normal en la comanda a nuestra elección, esto nos cambiará la pantalla a la de visualización de comanda.
+
+### Pantalla de visualización de comanda
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/list_view_page.png" width="35%">
+</p>
+
+Esta es la pantalla de visualización de comanda, aquí podremos ver con mayor detalle la comanda que hayamos seleccionado.
+Tenemos tanto número de mesa, título, descripción, precio total y además una lista de platos que son los platos que han sido agregados a esa comanda, en conjunto a su respectivo precio.
+
+En la parte superior, tenemos tres botones, que analizaremos de izquierda a derecha:
+- Botón de exportar a .CSV : Al utilizar este botón se generará un archivo JSON con la información de la comanda, que será recogido por un script de Pyhon ejecutado mediante Chaquopy que retomará los datos de ese JSON y generará un archivo .CSV mediante un DataFrame de Pandas. Es decir, este botón servirá para generar un archivo .CSV que será posteriormente descargado donde se mostrará la cuenta del cliente que haya pedido esa comanda. Esto permitirá ahorrar tiempo y papel tanto para el cliente como para el restaurante. 
