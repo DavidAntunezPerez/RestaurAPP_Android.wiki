@@ -186,3 +186,5 @@ En caso de que la cámara tenga permisos, accederás a la cámara de tu disposit
 <p align="center">
 <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/camera_takepicture_page.png" width="35%">
 </p>
+
+Finalmente, contamos con el botón de Cerrar sesión de la esquina superior derecha, con este botón podremos cerrar nuestra sesión actual para volver a la pantalla de inicio de sesión y, si queremos, acceder con otra cuenta.
