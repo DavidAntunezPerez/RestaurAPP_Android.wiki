@@ -1,7 +1,7 @@
 
 ## Pantalla de Inicio de Sesión
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/sign_in_page.png" width="25%" align="center">
+  <img src="https://raw.githubusercontent.com/DavidAntunezPerez/RestaurAPP_Android/master/images/sign_in_page.png" width="35%" align="center">
 </p
 
 Esta es la pantalla que veremos la primera vez que iniciemos la aplicación. En ella se lleva a cabo un proceso de inicio de sesión, que es posible tanto con cuenta de Google como con tu correo electrónico y contraseña. El inicio de sesión cuenta con una validación que avisarán al usuario cuando la información de inicio de sesión presente algún error (bien sea porque no hay conexión a Internet, porque los credenciales no son válidos...). Agregar también que para el inicio de sesión con Google puedes utilizar cualquier cuenta de Google, si la cuenta de Google no estaba registrada en la aplicación, el registro y acceso es automático.
